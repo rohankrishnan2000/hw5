@@ -137,7 +137,7 @@ SearchResult Search::findShipwreck()
       int distanceToEnd = lastSegments[chosenRobot] - currentPosition;
       int distanceForTrip = tripLength - distanceTraveled;
       int driveDistance = std::min(MAX_SEGMENTS_PER_DRIVE,
-                                   std::min(distanceToEnd, distanceForTirp));
+                                   std::min(distanceToEnd, distanceForTrip));
       DriveResult result = mothership.driveActiveRobot(driveDistance);
       distanceTraveled += result.segmentsMoved;
 
